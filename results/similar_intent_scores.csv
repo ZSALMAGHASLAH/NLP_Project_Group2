@@ -1,0 +1,9 @@
+group,n_test,TF-IDF + LR | group F1,TF-IDF + LR | within-group errors,MiniLM + LR | group F1,MiniLM + LR | within-group errors
+card delivery,80,0.9103,5,0.8854,8
+card not usable,120,0.9129,6,0.9661,2
+virtual card,120,0.8961,8,0.9393,3
+physical card,120,0.9414,0,0.9872,0
+top-up problems,120,0.8339,16,0.9115,9
+transfer status,120,0.8189,14,0.8265,12
+card security,120,0.9006,4,0.9211,4
+identity verification,120,0.8149,21,0.95,6

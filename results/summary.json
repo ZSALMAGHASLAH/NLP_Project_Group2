@@ -1,0 +1,27 @@
+{
+  "metrics": {
+    "TF-IDF + LR": {
+      "accuracy": 0.8922,
+      "macro_f1": 0.8923
+    },
+    "MiniLM + LR": {
+      "accuracy": 0.9305,
+      "macro_f1": 0.9304
+    }
+  },
+  "mcnemar": {
+    "only_TF-IDF + LR_correct": 74,
+    "only_MiniLM + LR_correct": 192,
+    "p_value": 0.0
+  },
+  "similar_intent_summary": {
+    "TF-IDF + LR": {
+      "mean group F1": 0.8786,
+      "total within-group errors": 74
+    },
+    "MiniLM + LR": {
+      "mean group F1": 0.9234,
+      "total within-group errors": 44
+    }
+  }
+}
