@@ -4,11 +4,16 @@ Classifies a short banking customer-service message into one of 77 intents (BANK
 **TF-IDF + Logistic Regression** with **pretrained sentence embeddings (all-MiniLM-L6-v2) + Logistic Regression**.
 
 ## Team
-| Member | ID | Responsibility |
-|---|---|---|
-| Zainab Saeed Almaghaslah | 2230006830 | All code: data preparation, both methods, evaluation, error-case selection, Try it cell |
-| Amal Saad Alghamdi | 2230003828 | Report, appendix, original examples |
-| Ibtisam Ahmad Alsuhaymi | 2230006103 | Report, slides, error explanations, original examples |
+
+| Member | ID | Main Responsibility |
+| --- | --- | --- |
+| Zainab Saeed Almaghaslah | 2230006830 | Model evaluation and comparison using accuracy and macro-F1, and the Try it prediction cell. |
+| Amal Saad Alghamdi | 2230003828 | Data preparation, training/development/test splitting, and Method 1: TF-IDF with Logistic Regression. |
+| Ibtisam Ahmad Alsuhaymi | 2230006103 | Method 2: pretrained sentence embeddings with Logistic Regression, and error analysis. |
+
+### Shared Responsibilities
+
+All team members contribute to project testing, report preparation, presentation, and providing two original labelled examples per member.
 
 ## Run it (VS Code)
 1. Install VS Code extensions **Python** and **Jupyter**.
